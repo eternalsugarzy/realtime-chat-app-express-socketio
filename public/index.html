@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Realtime Chat App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Layar pertama: pilih nama & room sebelum masuk chat -->
+  <div id="join-screen">
+    <h1>Realtime Chat App</h1>
+    <input id="username-input" placeholder="Nama kamu" />
+    <input id="room-input" placeholder="Nama room (mis: umum)" />
+    <button id="join-btn">Join Room</button>
+  </div>
+
+  <!-- Layar chat: baru muncul setelah join -->
+  <div id="chat-screen" class="hidden">
+    <div id="sidebar">
+      <h2 id="room-title"></h2>
+      <p>User online:</p>
+      <ul id="user-list"></ul>
+    </div>
+    <div id="chat-main">
+      <ul id="messages"></ul>
+      <form id="message-form">
+        <input id="message-input" autocomplete="off" placeholder="Ketik pesan..." />
+        <button type="submit">Kirim</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- socket.io-client disuntikkan otomatis oleh library socket.io di server -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

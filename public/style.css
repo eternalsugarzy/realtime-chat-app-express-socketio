@@ -1,0 +1,20 @@
+* { box-sizing: border-box; font-family: sans-serif; }
+body { margin: 0; height: 100vh; display: flex; align-items: center; justify-content: center; background: #f0f2f5; }
+.hidden { display: none; }
+
+#join-screen { text-align: center; }
+#join-screen input { display: block; margin: 8px auto; padding: 8px; width: 220px; }
+#join-screen button { padding: 8px 16px; }
+
+#chat-screen { display: flex; width: 90vw; max-width: 800px; height: 80vh; border: 1px solid #ccc; background: #fff; }
+#sidebar { width: 180px; border-right: 1px solid #ccc; padding: 12px; overflow-y: auto; }
+#sidebar ul { list-style: none; padding: 0; }
+
+#chat-main { flex: 1; display: flex; flex-direction: column; }
+#messages { flex: 1; list-style: none; margin: 0; padding: 12px; overflow-y: auto; }
+#messages li { margin-bottom: 6px; }
+#messages li.system { color: #888; font-style: italic; }
+
+#message-form { display: flex; border-top: 1px solid #ccc; }
+#message-input { flex: 1; padding: 10px; border: none; }
+#message-form button { padding: 10px 16px; border: none; background: #2563eb; color: #fff; cursor: pointer; }
